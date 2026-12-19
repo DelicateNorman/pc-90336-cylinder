@@ -1,0 +1,16 @@
+python3 -I -B submission/front.py < submission/example.json
+{"pointwise": true, "counts_zero_stack": [2, 1, 1, 0, 1]}
+
+python3 -I -B submission/front.py
+Input: {"additions":[[1,0,2]]}
+{"pointwise": false}
+
+python3 -I -B submission/simulate.py
+inputs 236 stack tests 708 [((False, 10), 380), ((False, 20), 154), ((True, 10), 174)]
+front, isolated firing, huge gaps and duplicate coordinates passed
+
+python3 -I -B submission/cylinder.py
+9 exact cylinder symbols, both cancellations
+2541 hinge checks
+9261 column comparisons
+diagonal and width-two checks including wrong-phase control
